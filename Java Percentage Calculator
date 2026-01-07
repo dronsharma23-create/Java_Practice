@@ -1,0 +1,35 @@
+// Program to take input from user and
+// Calculating the % of a student in CBSE exams
+import java.util.Scanner;
+
+class main {
+    public static void main(String[] args) {
+        System.out.println("Taking input from the user");
+        Scanner sc = new Scanner (System.in); 
+        System.out.println("Enter marks of 1st subject");
+        float a = sc.nextFloat();
+        //float s1 = a;
+        System.out.println("Enter marks of 2nd subject");
+         float b = sc.nextFloat();
+         //float s2 = s1 + b;
+         System.out.println("Enter marks of 3rd subject");
+         float c = sc.nextFloat();
+         //float s3 = s2 + c;
+         System.out.println("Enter marks of 4th subject");
+         float d = sc.nextFloat();
+        
+         //float s4 = s3 + d;
+         System.out.println("Enter marks of 5th subject");
+         float e = sc.nextFloat();
+         //float s5 = s4 + e;
+         float total = a + b + c + d + e;
+         
+       System.out.println(total);
+        float percentage = (float) (total / 500)*100 ;
+    
+       System.out.println("total = " + total);
+       System.out.println("percentage = " + percentage);
+       
+       
+    }
+}
